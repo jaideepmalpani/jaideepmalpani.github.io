@@ -1,0 +1,512 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Jaideep Malpani: Operator. Seller. Builder.</title>
+  <meta name="description" content="Senior executive with 8+ years solving complex operational, sales, and product challenges. CA by training. Proven across fintech, fund administration, and B2B technology."/>
+  <meta property="og:title" content="Jaideep Malpani: Operator. Seller. Builder."/>
+  <meta property="og:description" content="I solve problems. The industry has been financial services. The skills travel further."/>
+  <meta property="og:url" content="https://www.jaideepmalpani.com"/>
+  <meta property="og:type" content="website"/>
+  <link rel="canonical" href="https://www.jaideepmalpani.com"/>
+  <link rel="preconnect" href="https://fonts.googleapis.com"/>
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,600&family=Epilogue:ital,wght@0,300;0,400;0,500;0,600;1,300&display=swap" rel="stylesheet"/>
+  <style>
+    :root {
+      --bg:#07090c; --bg2:#0c0f14; --bg3:#111620;
+      --surface:#151b25; --surface2:#1c2533;
+      --border:rgba(255,255,255,0.06); --border2:rgba(255,255,255,0.11);
+      --gold:#c8a454; --gold2:#e2bc6e; --gold3:#f0d49a;
+      --gold-bg:rgba(200,164,84,0.10);
+      --text:#dde4ee; --text2:#8899aa; --text3:#44566a; --white:#ffffff;
+      --solve:#3d8ef5; --sell:#c8a454; --build:#5dbe8a;
+      --font-hero:'Bebas Neue',sans-serif;
+      --font-serif:'Cormorant Garamond',serif;
+      --font-body:'Epilogue',sans-serif;
+      --max:1180px; --ease:cubic-bezier(0.4,0,0.2,1);
+    }
+    *,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+    html{scroll-behavior:smooth}
+    body{background:var(--bg);color:var(--text);font-family:var(--font-body);font-size:16px;line-height:1.7;overflow-x:hidden}
+    body::after{content:'';position:fixed;inset:0;pointer-events:none;z-index:999;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='300' height='300'%3E%3Cfilter id='g'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.75' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='300' height='300' filter='url(%23g)' opacity='0.04'/%3E%3C/svg%3E");opacity:.35}
+
+    /* NAV */
+    nav{position:fixed;top:0;left:0;right:0;z-index:200;height:60px;display:flex;align-items:center;justify-content:space-between;padding:0 48px;background:rgba(7,9,12,0.88);backdrop-filter:blur(24px);border-bottom:1px solid var(--border);transition:background .3s}
+    .nav-wordmark{font-family:var(--font-hero);font-size:22px;letter-spacing:.12em;color:var(--white);text-decoration:none}
+    .nav-wordmark span{color:var(--gold)}
+    .nav-links{display:flex;gap:36px;list-style:none}
+    .nav-links a{font-family:var(--font-body);font-size:12px;font-weight:500;letter-spacing:.12em;text-transform:uppercase;color:var(--text2);text-decoration:none;transition:color .25s}
+    .nav-links a:hover{color:var(--white)}
+    .nav-pill{background:var(--gold)!important;color:var(--bg)!important;padding:7px 18px;border-radius:100px;font-weight:600!important;transition:background .25s,transform .25s!important}
+    .nav-pill:hover{background:var(--gold2)!important;transform:scale(1.03)}
+
+    /* HERO */
+    #hero{min-height:100vh;display:flex;align-items:center;padding:100px 48px 80px;position:relative;overflow:hidden}
+    .blob{position:absolute;border-radius:50%;pointer-events:none;filter:blur(80px)}
+    .blob-1{width:600px;height:600px;top:-150px;right:-100px;background:radial-gradient(circle,rgba(200,164,84,0.08),transparent 70%)}
+    .blob-2{width:500px;height:500px;bottom:-100px;left:-150px;background:radial-gradient(circle,rgba(61,142,245,0.06),transparent 70%)}
+    .hero-lines{position:absolute;inset:0;background-image:repeating-linear-gradient(0deg,transparent,transparent 79px,rgba(255,255,255,0.018) 80px);pointer-events:none}
+    .hero-inner{max-width:var(--max);margin:0 auto;width:100%;position:relative;z-index:1}
+    .hero-number{font-family:var(--font-hero);font-size:clamp(120px,18vw,220px);line-height:.85;color:rgba(255,255,255,0.03);letter-spacing:-.02em;position:absolute;top:-40px;right:-20px;pointer-events:none;user-select:none}
+    .hero-kicker{display:inline-flex;align-items:center;gap:10px;font-size:11px;font-weight:600;letter-spacing:.2em;text-transform:uppercase;color:var(--gold);margin-bottom:28px}
+    .hero-kicker::before{content:'';width:28px;height:1px;background:var(--gold)}
+    h1{font-family:var(--font-hero);font-size:clamp(64px,10vw,130px);line-height:.9;letter-spacing:.04em;color:var(--white);margin-bottom:0}
+    h1 .accent{color:var(--gold)}
+    .hero-divider{width:80px;height:1px;background:linear-gradient(90deg,var(--gold),transparent);margin:32px 0}
+    .hero-tagline{font-family:var(--font-serif);font-size:clamp(20px,2.5vw,28px);font-style:italic;color:var(--text2);line-height:1.5;max-width:560px;margin-bottom:16px}
+    .hero-sub{font-size:15px;color:var(--text3);max-width:480px;margin-bottom:44px;line-height:1.75}
+    .hero-ctas{display:flex;gap:14px;flex-wrap:wrap;align-items:center}
+    .btn-gold{background:var(--gold);color:var(--bg);padding:13px 28px;border-radius:6px;font-family:var(--font-body);font-size:13px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;text-decoration:none;display:inline-flex;align-items:center;gap:8px;transition:background .25s,transform .25s,box-shadow .25s}
+    .btn-gold:hover{background:var(--gold2);transform:translateY(-2px);box-shadow:0 10px 32px rgba(200,164,84,0.28)}
+    .btn-ghost{border:1px solid var(--border2);color:var(--text2);padding:13px 28px;border-radius:6px;font-family:var(--font-body);font-size:13px;font-weight:500;letter-spacing:.08em;text-transform:uppercase;text-decoration:none;display:inline-flex;align-items:center;gap:8px;transition:border-color .25s,color .25s,background .25s}
+    .btn-ghost:hover{border-color:var(--gold);color:var(--gold);background:var(--gold-bg)}
+
+    /* TICKER */
+    .ticker{background:var(--surface);border-top:1px solid var(--border);border-bottom:1px solid var(--border);overflow:hidden;padding:14px 0}
+    .ticker-track{display:flex;gap:0;animation:ticker 32s linear infinite;white-space:nowrap}
+    .ticker-item{display:inline-flex;align-items:center;gap:14px;padding:0 40px;font-family:var(--font-body);font-size:12px;font-weight:500;letter-spacing:.12em;text-transform:uppercase;color:var(--text3)}
+    .ticker-dot{width:4px;height:4px;border-radius:50%;background:var(--gold);flex-shrink:0}
+    @keyframes ticker{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+
+    /* SECTIONS */
+    section{padding:100px 48px;position:relative}
+    .section-inner{max-width:var(--max);margin:0 auto}
+    h2{font-family:var(--font-hero);font-size:clamp(40px,5vw,64px);letter-spacing:.05em;color:var(--white);line-height:1;margin-bottom:12px}
+    h2 .serif{font-family:var(--font-serif);font-style:italic;font-size:.85em;letter-spacing:0;color:var(--gold)}
+    .section-kicker{display:inline-flex;align-items:center;gap:10px;font-size:11px;font-weight:600;letter-spacing:.2em;text-transform:uppercase;color:var(--gold);margin-bottom:14px}
+    .section-kicker::before{content:'';width:22px;height:1px;background:var(--gold)}
+    .section-lead{font-size:17px;color:var(--text2);max-width:580px;line-height:1.75;margin-bottom:64px}
+
+    /* PILLARS */
+    #pillars{background:var(--bg2)}
+    .pillars-intro{display:grid;grid-template-columns:1fr 1fr;gap:60px;align-items:end;margin-bottom:64px}
+    .pillars-intro-right{font-size:17px;color:var(--text2);line-height:1.8}
+    .pillars-intro-right strong{color:var(--text)}
+    .pillar-row{display:grid;grid-template-columns:repeat(3,1fr);gap:2px}
+    .pillar{background:var(--surface);padding:48px 36px;position:relative;overflow:hidden;transition:background .3s}
+    .pillar:hover{background:var(--surface2)}
+    .pillar::before{content:'';position:absolute;top:0;left:0;right:0;height:3px}
+    .pillar.solve::before{background:var(--solve)}
+    .pillar.sell::before{background:var(--sell)}
+    .pillar.build::before{background:var(--build)}
+    .pillar-num{font-family:var(--font-hero);font-size:80px;line-height:1;letter-spacing:-.02em;opacity:.06;position:absolute;bottom:24px;right:28px}
+    .pillar-icon{font-size:28px;margin-bottom:20px;display:block}
+    .pillar-word{font-family:var(--font-hero);font-size:40px;letter-spacing:.06em;margin-bottom:16px;line-height:1}
+    .pillar.solve .pillar-word{color:var(--solve)}
+    .pillar.sell .pillar-word{color:var(--sell)}
+    .pillar.build .pillar-word{color:var(--build)}
+    .pillar-desc{font-size:14px;color:var(--text2);line-height:1.75;margin-bottom:24px}
+    .pillar-proofs{display:flex;flex-direction:column;gap:8px}
+    .pillar-proof{display:flex;align-items:flex-start;gap:10px;font-size:13px;color:var(--text3);line-height:1.5}
+    .pillar-proof::before{content:'—';color:var(--text3);flex-shrink:0;margin-top:1px}
+
+    /* PROOF STRIP */
+    #proof{background:var(--surface);padding:60px 48px;border-top:1px solid var(--border);border-bottom:1px solid var(--border)}
+    .proof-inner{max-width:var(--max);margin:0 auto;display:grid;grid-template-columns:repeat(4,1fr);gap:40px}
+    .proof-num{font-family:var(--font-hero);font-size:52px;letter-spacing:.04em;color:var(--gold);line-height:1;margin-bottom:6px}
+    .proof-label{font-size:13px;color:var(--text2);line-height:1.5}
+    .proof-sub{font-size:11px;color:var(--text3);margin-top:2px}
+
+    /* STORY */
+    #story{background:var(--bg)}
+    .story-grid{display:grid;grid-template-columns:1fr 1.1fr;gap:80px;align-items:start}
+    .story-quote{font-family:var(--font-serif);font-size:clamp(22px,2.5vw,30px);font-style:italic;line-height:1.5;color:var(--text);border-left:2px solid var(--gold);padding-left:28px;margin-bottom:36px}
+    .story-body{font-size:15px;color:var(--text2);line-height:1.85;margin-bottom:18px}
+    .skill-badges{display:flex;flex-wrap:wrap;gap:8px;margin-top:36px}
+    .badge{background:var(--surface);border:1px solid var(--border);color:var(--text2);padding:6px 14px;border-radius:100px;font-size:12px;font-weight:500;letter-spacing:.04em;transition:border-color .25s,color .25s}
+    .badge:hover{border-color:var(--gold);color:var(--gold)}
+    .badge.hi{background:var(--gold-bg);border-color:rgba(200,164,84,0.25);color:var(--gold3)}
+
+    /* CAREER PATH */
+    .career-path{position:relative}
+    .career-path::before{content:'';position:absolute;left:0;top:8px;bottom:20px;width:1px;background:linear-gradient(to bottom,var(--gold),transparent)}
+    .career-node{display:grid;grid-template-columns:auto 1fr;gap:20px 24px;padding:0 0 32px 0}
+    .node-line{display:flex;flex-direction:column;align-items:center;padding-top:6px}
+    .node-year{font-size:11px;font-weight:600;letter-spacing:.1em;text-transform:uppercase;color:var(--gold);margin-bottom:4px}
+    .node-dot{width:10px;height:10px;border-radius:50%;background:var(--bg);border:2px solid var(--gold);flex-shrink:0;position:relative;z-index:1;transition:background .25s}
+    .career-node:hover .node-dot{background:var(--gold)}
+    .node-role{font-size:16px;font-weight:600;color:var(--white);margin-bottom:2px}
+    .node-org{font-size:13px;color:var(--text3);margin-bottom:8px}
+    .node-desc{font-size:13px;color:var(--text2);line-height:1.65}
+
+    /* PERSPECTIVES */
+    #perspectives{background:var(--bg2)}
+    .persp-header{display:flex;justify-content:space-between;align-items:flex-end;margin-bottom:48px;gap:24px;flex-wrap:wrap}
+    .persp-grid{display:grid;grid-template-columns:1.5fr 1fr 1fr;gap:20px}
+    .persp-card{background:var(--surface);border:1px solid var(--border);border-radius:10px;padding:32px;transition:border-color .25s,transform .25s;position:relative;overflow:hidden}
+    .persp-card:hover{border-color:rgba(200,164,84,0.35);transform:translateY(-3px)}
+    .persp-tag{display:inline-block;font-size:10px;font-weight:700;letter-spacing:.15em;text-transform:uppercase;color:var(--gold);background:var(--gold-bg);border:1px solid rgba(200,164,84,0.2);padding:4px 10px;border-radius:100px;margin-bottom:18px}
+    .persp-title{font-size:17px;font-weight:600;color:var(--white);line-height:1.35;margin-bottom:12px}
+    .persp-card.big .persp-title{font-size:21px}
+    .persp-excerpt{font-size:14px;color:var(--text2);line-height:1.65;margin-bottom:24px}
+    .persp-link{display:inline-flex;align-items:center;gap:6px;font-size:12px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:var(--gold);text-decoration:none;transition:gap .2s}
+    .persp-link:hover{gap:10px}
+    .persp-placeholder{margin-top:32px;padding:20px 24px;border:1px dashed var(--border2);border-radius:8px;font-size:13px;color:var(--text3);text-align:center}
+    .persp-placeholder a{color:var(--gold);text-decoration:none}
+
+    /* CONNECT */
+    #connect{background:var(--bg)}
+    .connect-grid{display:grid;grid-template-columns:1fr 1fr;gap:80px;align-items:start}
+    .connect-body{font-size:16px;color:var(--text2);line-height:1.8;margin-bottom:40px}
+    .connect-note{font-family:var(--font-serif);font-style:italic;font-size:18px;color:var(--text3);line-height:1.6;border-left:2px solid var(--border2);padding-left:20px;margin-bottom:40px}
+    .reach-list{display:flex;flex-direction:column;gap:12px}
+    .reach-item{display:flex;align-items:center;gap:16px;padding:16px 20px;background:var(--surface);border:1px solid var(--border);border-radius:10px;text-decoration:none;transition:border-color .25s,transform .25s,background .25s}
+    .reach-item:hover{border-color:var(--gold);transform:translateX(5px);background:var(--gold-bg)}
+    .reach-icon{width:40px;height:40px;border-radius:10px;background:var(--gold-bg);display:flex;align-items:center;justify-content:center;font-size:18px;flex-shrink:0}
+    .reach-text{flex:1}
+    .reach-title{font-size:14px;font-weight:600;color:var(--white);margin-bottom:2px}
+    .reach-sub{font-size:12px;color:var(--text3)}
+    .reach-arrow{color:var(--text3);font-size:16px}
+    .connect-card{background:linear-gradient(140deg,var(--surface) 0%,rgba(26,37,53,0.6) 100%);border:1px solid var(--border);border-radius:16px;padding:44px;position:relative;overflow:hidden}
+    .connect-card::before{content:'';position:absolute;top:0;left:0;right:0;height:2px;background:linear-gradient(90deg,var(--gold),var(--solve))}
+    .connect-card-title{font-family:var(--font-hero);font-size:36px;letter-spacing:.05em;color:var(--white);margin-bottom:12px}
+    .connect-card-sub{font-size:14px;color:var(--text2);line-height:1.7;margin-bottom:28px}
+    .who-list{display:flex;flex-direction:column;gap:10px;margin-bottom:32px}
+    .who-item{display:flex;align-items:center;gap:10px;font-size:14px;color:var(--text2)}
+    .who-dot{width:5px;height:5px;border-radius:50%;background:var(--gold);flex-shrink:0}
+
+    /* FOOTER */
+    footer{background:var(--bg2);border-top:1px solid var(--border);padding:36px 48px}
+    .footer-inner{max-width:var(--max);margin:0 auto;display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:20px}
+    .footer-mark{font-family:var(--font-hero);font-size:18px;letter-spacing:.1em;color:var(--white)}
+    .footer-mark span{color:var(--gold)}
+    .footer-links{display:flex;gap:24px;list-style:none}
+    .footer-links a{font-size:12px;color:var(--text3);text-decoration:none;transition:color .2s}
+    .footer-links a:hover{color:var(--gold)}
+    .footer-copy{font-size:12px;color:var(--text3)}
+
+    /* ANIMATIONS */
+    @keyframes fadeUp{from{opacity:0;transform:translateY(28px)}to{opacity:1;transform:translateY(0)}}
+    .au{animation:fadeUp .9s var(--ease) forwards;opacity:0}
+    .d1{animation-delay:.05s}.d2{animation-delay:.15s}.d3{animation-delay:.25s}.d4{animation-delay:.38s}.d5{animation-delay:.52s}
+    .reveal{opacity:0;transform:translateY(20px);transition:opacity .7s ease,transform .7s ease}
+    .reveal.on{opacity:1;transform:translateY(0)}
+
+    /* RESPONSIVE */
+    @media(max-width:900px){
+      nav{padding:0 24px}
+      .nav-links{display:none}
+      section{padding:70px 24px}
+      #hero{padding:90px 24px 60px}
+      .pillars-intro{grid-template-columns:1fr;gap:28px}
+      .pillar-row{grid-template-columns:1fr;gap:2px}
+      .story-grid{grid-template-columns:1fr;gap:48px}
+      .proof-inner{grid-template-columns:1fr 1fr;gap:28px}
+      .persp-grid{grid-template-columns:1fr}
+      .connect-grid{grid-template-columns:1fr;gap:48px}
+      footer{padding:28px 24px}
+      .footer-inner{flex-direction:column;align-items:flex-start}
+    }
+    @media(max-width:500px){
+      .proof-inner{grid-template-columns:1fr 1fr}
+      h1{font-size:58px}
+    }
+  </style>
+</head>
+<body>
+
+<nav id="topnav">
+  <a href="#hero" class="nav-wordmark">JM<span>.</span></a>
+  <ul class="nav-links">
+    <li><a href="#pillars">Approach</a></li>
+    <li><a href="#story">Story</a></li>
+    <li><a href="#perspectives">Thinking</a></li>
+    <li><a href="#connect" class="nav-pill">Connect</a></li>
+  </ul>
+</nav>
+
+<!-- HERO -->
+<section id="hero">
+  <div class="blob blob-1"></div>
+  <div class="blob blob-2"></div>
+  <div class="hero-lines"></div>
+  <div class="hero-inner">
+    <div class="hero-number" aria-hidden="true">JM</div>
+    <div class="hero-kicker au d1">Senior Executive · Operator · Builder</div>
+    <h1 class="au d2">JAIDEEP<br/><span class="accent">MALPANI</span></h1>
+    <div class="hero-divider au d3"></div>
+    <p class="hero-tagline au d3">
+      I solve complex problems.<br/>
+      <span style="font-size:0.8em;color:var(--text3)">The industry has been financial services.<br/>The skills travel further.</span>
+    </p>
+    <p class="hero-sub au d4">
+      8+ years operating at the intersection of sales, technology, and operations. Chartered Accountant by training. I've built products, led teams, closed deals, and fixed broken processes. Often all at once..
+    </p>
+    <div class="hero-ctas au d5">
+      <a href="#connect" class="btn-gold">Work With Me →</a>
+      <a href="#pillars" class="btn-ghost">How I Think</a>
+    </div>
+  </div>
+</section>
+
+<!-- TICKER -->
+<div class="ticker">
+  <div class="ticker-track">
+    <span class="ticker-item"><span class="ticker-dot"></span>Operational Problem-Solving</span>
+    <span class="ticker-item"><span class="ticker-dot"></span>Consultative Sales</span>
+    <span class="ticker-item"><span class="ticker-dot"></span>Product Strategy</span>
+    <span class="ticker-item"><span class="ticker-dot"></span>Fund Administration</span>
+    <span class="ticker-item"><span class="ticker-dot"></span>Digital Assets</span>
+    <span class="ticker-item"><span class="ticker-dot"></span>Team Building</span>
+    <span class="ticker-item"><span class="ticker-dot"></span>Go-To-Market Execution</span>
+    <span class="ticker-item"><span class="ticker-dot"></span>Process Design</span>
+    <span class="ticker-item"><span class="ticker-dot"></span>Fintech &amp; B2B</span>
+    <span class="ticker-item"><span class="ticker-dot"></span>Chartered Accountant</span>
+    <span class="ticker-item"><span class="ticker-dot"></span>Operational Problem-Solving</span>
+    <span class="ticker-item"><span class="ticker-dot"></span>Consultative Sales</span>
+    <span class="ticker-item"><span class="ticker-dot"></span>Product Strategy</span>
+    <span class="ticker-item"><span class="ticker-dot"></span>Fund Administration</span>
+    <span class="ticker-item"><span class="ticker-dot"></span>Digital Assets</span>
+    <span class="ticker-item"><span class="ticker-dot"></span>Team Building</span>
+    <span class="ticker-item"><span class="ticker-dot"></span>Go-To-Market Execution</span>
+    <span class="ticker-item"><span class="ticker-dot"></span>Process Design</span>
+    <span class="ticker-item"><span class="ticker-dot"></span>Fintech &amp; B2B</span>
+    <span class="ticker-item"><span class="ticker-dot"></span>Chartered Accountant</span>
+  </div>
+</div>
+
+<!-- THREE PILLARS -->
+<section id="pillars">
+  <div class="section-inner">
+    <div class="pillars-intro">
+      <div class="reveal">
+        <div class="section-kicker">How I Operate</div>
+        <h2>Three Ways I<br/><span class="serif">Create Value</span></h2>
+      </div>
+      <p class="pillars-intro-right reveal">
+        Most senior executives are strong in one lane. I've been pushed by career, by circumstance, by curiosity to operate in all three. <strong>I've sat in operations long enough to know how things break.</strong> I've sold long enough to know what clients actually care about. And I've built products long enough to know the best solutions come from real users, not whiteboards.<br/><br/>
+        That combination is rare. It means I come into any room (a sales conversation, a board review, a product sprint) with a different kind of map.
+      </p>
+    </div>
+    <div class="pillar-row">
+      <div class="pillar solve reveal">
+        <span class="pillar-icon">🔍</span>
+        <div class="pillar-word">SOLVE</div>
+        <p class="pillar-desc">Operational complexity is expensive and invisible. I find the friction, map the system, and design the fix, with an operator's instinct for what will actually hold at scale.</p>
+        <div class="pillar-proofs">
+          <div class="pillar-proof">Built and scaled operations serving 1,800+ fund entities</div>
+          <div class="pillar-proof">Redesigned onboarding workflows cutting turnaround time significantly</div>
+          <div class="pillar-proof">Led operational transitions across fund launches and tech migrations</div>
+        </div>
+        <div class="pillar-num">01</div>
+      </div>
+      <div class="pillar sell reveal">
+        <span class="pillar-icon">🤝</span>
+        <div class="pillar-word">SELL</div>
+        <p class="pillar-desc">I sell the way operators buy: understand the problem before pitching the solution. Consultative, relationship-first, grounded in the reality of complex B2B decisions.</p>
+        <div class="pillar-proofs">
+          <div class="pillar-proof">Director (Sales) building US South territory across FL &amp; TX</div>
+          <div class="pillar-proof">Closed PE, VC, hedge fund, and digital asset mandates</div>
+          <div class="pillar-proof">Bridge between technical product capability and client language</div>
+        </div>
+        <div class="pillar-num">02</div>
+      </div>
+      <div class="pillar build reveal">
+        <span class="pillar-icon">⚒️</span>
+        <div class="pillar-word">BUILD</div>
+        <p class="pillar-desc">Zero-to-one product development, team construction, and GTM engine design. I've taken ideas from napkin to launch and stayed close enough to know when to pivot.</p>
+        <div class="pillar-proofs">
+          <div class="pillar-proof">Led Crypto Backoffice from concept to market as VP Product</div>
+          <div class="pillar-proof">Built CommonSubDoc investor onboarding platform at Formidium</div>
+          <div class="pillar-proof">Grew and managed cross-functional fund admin teams</div>
+        </div>
+        <div class="pillar-num">03</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- PROOF STRIP -->
+<div id="proof">
+  <div class="proof-inner">
+    <div class="proof-stat reveal"><div class="proof-num">8+</div><div class="proof-label">Years across ops, product &amp; sales</div><div class="proof-sub">From analyst to Director</div></div>
+    <div class="proof-stat reveal"><div class="proof-num">$34B</div><div class="proof-label">AUA at Formidium</div><div class="proof-sub">Across 1,850+ fund entities</div></div>
+    <div class="proof-stat reveal"><div class="proof-num">700+</div><div class="proof-label">Fund managers served</div><div class="proof-sub">Hedge, PE, VC, digital assets</div></div>
+    <div class="proof-stat reveal"><div class="proof-num">CA</div><div class="proof-label">Chartered Accountant</div><div class="proof-sub">ICAI. The rigour behind the instinct.</div></div>
+  </div>
+</div>
+
+<!-- STORY -->
+<section id="story">
+  <div class="section-inner">
+    <div class="story-grid">
+      <div class="reveal">
+        <div class="section-kicker">The Background</div>
+        <h2>Operator<br/><span class="serif">First. Always.</span></h2>
+        <p class="story-quote">"I didn't start in sales. I started in the engine room. That is what makes the difference.."</p>
+        <p class="story-body">I qualified as a Chartered Accountant and spent my early years inside operations: running calculations, managing reconciliations, building reporting workflows, and figuring out why things break at the worst moment. That gave me something most senior sales and product people don't have: a genuine understanding of the work underneath the work.</p>
+        <p class="story-body">Over time I moved into product, taking operational knowledge and turning it into platforms used by hundreds of clients. Then into sales, where understanding the pain better than the buyer turned out to be the most powerful thing in the room.</p>
+        <p class="story-body">The industry has been fund administration and fintech. But the core of what I do is simple: understand a system, find the friction, build the bridge. That applies anywhere the problem is complex and the stakes are high.</p>
+        <div class="skill-badges">
+          <span class="badge hi">Complex B2B Sales</span>
+          <span class="badge hi">Product Strategy</span>
+          <span class="badge hi">Operations Design</span>
+          <span class="badge">Fund Administration</span>
+          <span class="badge">Digital Assets</span>
+          <span class="badge">Team Leadership</span>
+          <span class="badge">GTM Execution</span>
+          <span class="badge">Investor Onboarding</span>
+          <span class="badge">Fintech Platforms</span>
+          <span class="badge">Chartered Accountant</span>
+        </div>
+      </div>
+      <div class="reveal">
+        <div class="section-kicker">Career Path</div>
+        <h2 style="margin-bottom:40px">The <span class="serif">Journey</span></h2>
+        <div class="career-path">
+          <div class="career-node">
+            <div class="node-line"><div class="node-year">Now</div><div class="node-dot"></div></div>
+            <div class="node-content">
+              <div class="node-role">Director, Sales</div>
+              <div class="node-org">Formidium Corp. · US &amp; APAC</div>
+              <div class="node-desc">Building territory across US South: Florida and Texas.. Driving new mandates across hedge funds, PE, VC, and alternative investment managers. Consultative sales in a complex, high-trust category.</div>
+            </div>
+          </div>
+          <div class="career-node">
+            <div class="node-line"><div class="node-year">2022</div><div class="node-dot"></div></div>
+            <div class="node-content">
+              <div class="node-role">VP Product · BU Head, Crypto Backoffice</div>
+              <div class="node-org">Formidium Corp.</div>
+              <div class="node-desc">Led product strategy for fund accounting and investor onboarding platforms. Took Crypto Backoffice from zero to market as an integrated Web3 back-office ecosystem for digital asset managers.</div>
+            </div>
+          </div>
+          <div class="career-node">
+            <div class="node-line"><div class="node-year">2017</div><div class="node-dot"></div></div>
+            <div class="node-content">
+              <div class="node-role">Financial Analyst → Manager → AVP</div>
+              <div class="node-org">Sudrania Fund Services (now Formidium)</div>
+              <div class="node-desc">Grew through every layer of fund operations: NAV calculations, three-way reconciliation, to managing teams of fund administrators across multi-asset, multi-jurisdiction structures.</div>
+            </div>
+          </div>
+          <div class="career-node">
+            <div class="node-line"><div class="node-year">Foundation</div><div class="node-dot"></div></div>
+            <div class="node-content">
+              <div class="node-role">Chartered Accountant</div>
+              <div class="node-org">ICAI · University of Rajasthan</div>
+              <div class="node-desc">The financial rigour that runs through every product decision, sales conversation, and operational call made since.</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- PERSPECTIVES -->
+<section id="perspectives">
+  <div class="section-inner">
+    <div class="persp-header">
+      <div class="reveal">
+        <div class="section-kicker">Thinking Out Loud</div>
+        <h2>Perspectives on <span class="serif">Business &amp; Ops</span></h2>
+      </div>
+      <a href="https://www.linkedin.com/in/jaideepmalpani/" target="_blank" class="btn-ghost reveal">All Posts on LinkedIn →</a>
+    </div>
+    <div class="persp-grid">
+      <div class="persp-card big reveal">
+        <div class="persp-tag">Featured</div>
+        <div class="persp-title">Why the Best Sales Execs Think Like Operators (And Why Most Don't)</div>
+        <div class="persp-excerpt">The most common failure mode in complex B2B sales is pitching before diagnosing. When you've spent years in operations, you hear the real problem inside the polite version the client tells you. That asymmetry is a competitive edge, if you know how to use it.</div>
+        <a href="https://www.linkedin.com/in/jaideepmalpani/" target="_blank" class="persp-link">Read on LinkedIn →</a>
+      </div>
+      <div class="persp-card reveal">
+        <div class="persp-tag">Insight</div>
+        <div class="persp-title">The Operational Debt Nobody Talks About in Scaling Businesses</div>
+        <div class="persp-excerpt">Technical debt gets attention. Operational debt (the workarounds, the manual patches, the "we'll fix it later") quietly compounds until it breaks something important.</div>
+        <a href="https://www.linkedin.com/in/jaideepmalpani/" target="_blank" class="persp-link">View →</a>
+      </div>
+      <div class="persp-card reveal">
+        <div class="persp-tag">Opinion</div>
+        <div class="persp-title">From Zero to One in Product: What the Frameworks Miss</div>
+        <div class="persp-excerpt">Every product book tells you to talk to users. Fewer tell you what it feels like to build when users don't yet know what they need. Lessons from building fintech platforms.</div>
+        <a href="https://www.linkedin.com/in/jaideepmalpani/" target="_blank" class="persp-link">View →</a>
+      </div>
+    </div>
+    <div class="persp-placeholder reveal">
+      ✏️ <strong>Replace with your real LinkedIn posts.</strong> Paste your post text or URLs and I'll update these cards instantly. <a href="https://www.linkedin.com/in/jaideepmalpani/" target="_blank">View your LinkedIn →</a>
+    </div>
+  </div>
+</section>
+
+<!-- CONNECT -->
+<section id="connect">
+  <div class="section-inner">
+    <div class="connect-grid">
+      <div class="reveal">
+        <div class="section-kicker">Get In Touch</div>
+        <h2>Let's Talk<br/><span class="serif">Real Problems.</span></h2>
+        <p class="connect-body">I'm most useful in conversations where the problem is genuinely complex, where the answer isn't obvious and the stakes of getting it wrong are real. If you're building something, fixing something, or trying to figure out what's actually broken, I'm interested.</p>
+        <p class="connect-note">"No hard sells. No canned pitches. Just honest conversation about what you're trying to do."</p>
+        <div class="reach-list">
+          <a href="https://www.linkedin.com/in/jaideepmalpani/" target="_blank" class="reach-item">
+            <div class="reach-icon">💼</div>
+            <div class="reach-text"><div class="reach-title">Connect on LinkedIn</div><div class="reach-sub">linkedin.com/in/jaideepmalpani</div></div>
+            <div class="reach-arrow">→</div>
+          </a>
+          <a href="mailto:jaideep@formidium.com" class="reach-item">
+            <div class="reach-icon">✉️</div>
+            <div class="reach-text"><div class="reach-title">Email Directly</div><div class="reach-sub">For serious conversations</div></div>
+            <div class="reach-arrow">→</div>
+          </a>
+          <a href="https://formidium.com" target="_blank" class="reach-item">
+            <div class="reach-icon">🏢</div>
+            <div class="reach-text"><div class="reach-title">Formidium Corp.</div><div class="reach-sub">$34B AUA · Global fund administration</div></div>
+            <div class="reach-arrow">→</div>
+          </a>
+        </div>
+      </div>
+      <div class="reveal">
+        <div class="connect-card">
+          <div class="connect-card-title">WHO I WORK WITH</div>
+          <div class="connect-card-sub">I have the most impact in situations that combine operational complexity with commercial stakes, where understanding how the work actually gets done changes the nature of the conversation.</div>
+          <div class="who-list">
+            <div class="who-item"><div class="who-dot"></div>Senior executives navigating operational transformation</div>
+            <div class="who-item"><div class="who-dot"></div>Founders building B2B products in complex industries</div>
+            <div class="who-item"><div class="who-dot"></div>Fund managers evaluating technology and admin partners</div>
+            <div class="who-item"><div class="who-dot"></div>Sales leaders who want a sharper operator's lens</div>
+            <div class="who-item"><div class="who-dot"></div>Peers open to a candid exchange of thinking</div>
+          </div>
+          <a href="https://www.linkedin.com/in/jaideepmalpani/" target="_blank" class="btn-gold" style="width:100%;justify-content:center">Start a Conversation →</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="footer-inner">
+    <div class="footer-mark">JAIDEEP <span>MALPANI</span></div>
+    <ul class="footer-links">
+      <li><a href="#pillars">Approach</a></li>
+      <li><a href="#story">Story</a></li>
+      <li><a href="#perspectives">Thinking</a></li>
+      <li><a href="https://www.linkedin.com/in/jaideepmalpani/" target="_blank">LinkedIn</a></li>
+      <li><a href="https://formidium.com" target="_blank">Formidium</a></li>
+    </ul>
+    <div class="footer-copy">© 2025 Jaideep Malpani · jaideepmalpani.com</div>
+  </div>
+</footer>
+
+<script>
+  const ro = new IntersectionObserver(entries => {
+    entries.forEach(e => { if(e.isIntersecting){e.target.classList.add('on');ro.unobserve(e.target)} });
+  },{threshold:.10});
+  document.querySelectorAll('.reveal').forEach(el=>ro.observe(el));
+
+  const nav = document.getElementById('topnav');
+  window.addEventListener('scroll',()=>{
+    nav.style.background = window.scrollY>40?'rgba(7,9,12,0.97)':'rgba(7,9,12,0.88)';
+  });
+
+  const secs = document.querySelectorAll('section[id]');
+  const links = document.querySelectorAll('.nav-links a:not(.nav-pill)');
+  window.addEventListener('scroll',()=>{
+    let cur='';
+    secs.forEach(s=>{if(window.scrollY>=s.offsetTop-80)cur=s.id});
+    links.forEach(l=>{l.style.color=l.getAttribute('href')==='#'+cur?'var(--white)':''});
+  });
+</script>
+</body>
+</html>
